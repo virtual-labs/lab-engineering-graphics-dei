@@ -15,7 +15,7 @@
             "name": "Introduction to engineering drawing",
             "short-name": "engineering-drawing",
             "repo": "https://github.com/virtual-labs/exp-engineering-drawing-dei",
-            "tag": "v1.0.0",
+            "tag": "v1.0.1",
             "deploy": true
         },
         {
@@ -84,10 +84,11 @@
     ],
     "targetAudience": {
         "UG": [
-            " Data Structures & Algorithms for 1st & 2nd year B. Tech./ B.E in Computer Science & Information Technology <br/>- B.Sc / B.S in Computer Science "
+            "B.E. / B.Tech – 1st Year (All Branches)",
+            "Polytechnic / Diploma Students – 1st Year (All Branches)"
         ],
         "PG": [
-            "Computer Science, Information Technology, Compilers, Operating systems, Databases, AI and Software engineering. <br/> - Ph. D. Beginners"
+            ""
         ]
     },
     "objective": "The objectives of the Engineering Graphics Lab are:<ul><li>To familiarize students with the fundamental principles of engineering drawing.</li><li>To enable students to construct and investigate special curves and apply scales in graphical representations.</li><li>To strengthen comprehension through hands-on activities instead of rote memorization.</li><li>To develop problem-solving skills via geometrical constructions.</li><li>To appreciate the principles and applications of projections, covering points, lines, planes, and solids.</li></ul>",
